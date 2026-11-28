@@ -1,3 +1,7 @@
+## dev-20261128_1947 — 2026-11-28
+
+- Shot verdict: a shot in which the pump never ran still says the grind setting is good (#2255) (11528772)
+
 ## dev-20261128_1416 — 2026-11-28
 
 - Merge pull request #2251 from mxkissnr/main (03ad2be8)
