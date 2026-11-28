@@ -1,3 +1,7 @@
+## dev-20261128_2252 — 2026-11-28
+
+- Logs: name the machine in live polling, preheat and power log lines (#2260) (a3bce389)
+
 ## dev-20261128_2230 — 2026-11-28
 
 - Live tab: keep a non-default machine live when SSE falls back to REST polling (#2259) (b2a2a75a)
