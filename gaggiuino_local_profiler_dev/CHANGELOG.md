@@ -1,3 +1,7 @@
+## dev-20261128_2155 — 2026-11-28
+
+- Preheat history: close the old default machine's open run when the… (#2258) (f7cf7970)
+
 ## dev-20261128_2108 — 2026-11-28
 
 - Live tab for every machine: per-machine live polling and SSE keyed by machineId (#2257) (5334e2f2)
