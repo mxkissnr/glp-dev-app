@@ -1,3 +1,7 @@
+## dev-20261128_2108 — 2026-11-28
+
+- Live tab for every machine: per-machine live polling and SSE keyed by machineId (#2257) (5334e2f2)
+
 ## dev-20261128_1947 — 2026-11-28
 
 - Shot verdict: a shot in which the pump never ran still says the grind setting is good (#2255) (11528772)
