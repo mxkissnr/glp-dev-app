@@ -1,3 +1,7 @@
+## dev-20261128_2230 — 2026-11-28
+
+- Live tab: keep a non-default machine live when SSE falls back to REST polling (#2259) (b2a2a75a)
+
 ## dev-20261128_2155 — 2026-11-28
 
 - Preheat history: close the old default machine's open run when the… (#2258) (f7cf7970)
