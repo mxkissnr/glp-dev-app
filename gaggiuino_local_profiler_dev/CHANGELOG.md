@@ -1,3 +1,13 @@
+## dev-20261128_1416 — 2026-11-28
+
+- Merge pull request #2251 from mxkissnr/main (03ad2be8)
+- Merge pull request #2249 from mxkissnr/release/v3.10.0 (c634e5c9)
+- docs(release): lead What's New with the shot donation, align wording (d9d495c5)
+- docs(changelog): merge the three date and time fixes into one entry (c36db4d6)
+- chore: regenerate screenshots and dev-stats for v3.10.0 (0d63fa02)
+- chore: whats-new entry for v3.10.0, keeping the latest eight releases (466f50e9)
+- chore: release v3.10.0 (version, changelog, whats-new, docs) (4ff108a7)
+
 ## dev-20261128_1218 — 2026-11-28
 
 - ci: security scan report survives a single findings artifact and closes clean branches' issues (#2246) (106afee9)
