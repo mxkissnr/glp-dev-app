@@ -1,3 +1,7 @@
+## dev-20261130_2010 — 2026-11-30
+
+- fix(deps): update go-dependencies (#2264) (e41afb8b)
+
 ## dev-20261130_1952 — 2026-11-30
 
 - chore(deps): update github-actions (#2263) (c26c6897)
