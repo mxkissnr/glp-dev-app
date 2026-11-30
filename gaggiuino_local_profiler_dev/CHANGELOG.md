@@ -1,3 +1,7 @@
+## dev-20261130_2019 — 2026-11-30
+
+- chore(deps): update golang:1.27.4-alpine docker digest to 70bd7dd (#2262) (9227998d)
+
 ## dev-20261130_2010 — 2026-11-30
 
 - fix(deps): update go-dependencies (#2264) (e41afb8b)
