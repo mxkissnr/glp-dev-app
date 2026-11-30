@@ -1,3 +1,7 @@
+## dev-20261130_2025 — 2026-11-30
+
+- chore(deps): update actions/setup-go digest to d8cbb80 (#2261) (9da7a065)
+
 ## dev-20261130_2019 — 2026-11-30
 
 - chore(deps): update golang:1.27.4-alpine docker digest to 70bd7dd (#2262) (9227998d)
