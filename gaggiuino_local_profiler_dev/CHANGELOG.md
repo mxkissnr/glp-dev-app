@@ -1,3 +1,7 @@
+## dev-20261130_1952 — 2026-11-30
+
+- chore(deps): update github-actions (#2263) (c26c6897)
+
 ## dev-20261128_2252 — 2026-11-28
 
 - Logs: name the machine in live polling, preheat and power log lines (#2260) (a3bce389)
