@@ -1,3 +1,8 @@
+## dev-20261201_2025 — 2026-12-01
+
+- Maintenance auto-sync logs the same backflush on every sync cycle… (#2313) (7238406b)
+- docs: generalise the domain-logic rule to Go decides, TypeScript displays (#2321) (17d520a8)
+
 ## dev-20261201_2003 — 2026-12-01
 
 - fix(docker): upgrade OpenSSL in the runtime image for CVE-2026-124709 (#2322) (d3a4630c)
