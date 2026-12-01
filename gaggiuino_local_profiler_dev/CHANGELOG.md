@@ -1,3 +1,8 @@
+## dev-20261201_2003 — 2026-12-01
+
+- fix(docker): upgrade OpenSSL in the runtime image for CVE-2026-124709 (#2322) (d3a4630c)
+- docs: single source of domain logic and verified machine behaviour in CLAUDE.md (#2314) (4551264f)
+
 ## dev-20261130_2025 — 2026-11-30
 
 - chore(deps): update actions/setup-go digest to d8cbb80 (#2261) (9da7a065)
