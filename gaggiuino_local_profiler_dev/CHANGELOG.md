@@ -1,3 +1,7 @@
+## dev-20261201_2035 — 2026-12-01
+
+- Compute the shot score only in the backend (remove the TypeScript twin) (#2324) (49c7a966)
+
 ## dev-20261201_2025 — 2026-12-01
 
 - Maintenance auto-sync logs the same backflush on every sync cycle… (#2313) (7238406b)
