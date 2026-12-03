@@ -1,3 +1,7 @@
+## dev-20261203_1852 — 2026-12-03
+
+- fix(auth): recognise ingress through X-Forwarded-Prefix before HA removes X-Ingress-Path (#2335) (31132fc9)
+
 ## dev-20261203_1710 — 2026-12-03
 
 - fix(shots): refresh the open shot when the server score or bean-target hint changes (#2331) (c11bb23b)
