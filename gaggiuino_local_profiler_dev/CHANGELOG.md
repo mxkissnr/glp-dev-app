@@ -1,3 +1,7 @@
+## dev-20261203_1710 — 2026-12-03
+
+- fix(shots): refresh the open shot when the server score or bean-target hint changes (#2331) (c11bb23b)
+
 ## dev-20261203_1702 — 2026-12-03
 
 - fix(docker): upgrade all base packages in the runtime image (CVE-2026-140044) (#2333) (3ec5f58f)
