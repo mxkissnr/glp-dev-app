@@ -1,3 +1,7 @@
+## dev-20261203_2117 — 2026-12-03
+
+- fix(onboarding): modal welcome dialog with a single title and a restore-from-backup entry (#2336) (17cff84e)
+
 ## dev-20261203_1852 — 2026-12-03
 
 - fix(auth): recognise ingress through X-Forwarded-Prefix before HA removes X-Ingress-Path (#2335) (31132fc9)
