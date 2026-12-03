@@ -1,3 +1,7 @@
+## dev-20261203_1702 — 2026-12-03
+
+- fix(docker): upgrade all base packages in the runtime image (CVE-2026-140044) (#2333) (3ec5f58f)
+
 ## dev-20261201_2035 — 2026-12-01
 
 - Compute the shot score only in the backend (remove the TypeScript twin) (#2324) (49c7a966)
