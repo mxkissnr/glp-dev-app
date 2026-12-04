@@ -1,3 +1,7 @@
+## dev-20261204_2245 — 2026-12-04
+
+- Compute grind advice and the share-card verdict only in the backend (#2345) (eef5eef1)
+
 ## dev-20261204_1537 — 2026-12-04
 
 - Mobile nav editor controls have identical accessible names (#2286) (#2343) (cea9f6c3)
