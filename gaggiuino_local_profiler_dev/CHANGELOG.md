@@ -1,3 +1,7 @@
+## dev-20261204_2306 — 2026-12-04
+
+- New bean form silently drops out-of-range values (#2347) (fa5bb5c6)
+
 ## dev-20261204_2253 — 2026-12-04
 
 - Shot counter reset on the machine stops the import of new shots (#2346) (843535b6)
