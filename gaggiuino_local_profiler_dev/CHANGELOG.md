@@ -1,3 +1,7 @@
+## dev-20261204_0726 — 2026-12-04
+
+- Onboarding: Save without host gives no feedback (#2337) (eefef812)
+
 ## dev-20261203_2117 — 2026-12-03
 
 - fix(onboarding): modal welcome dialog with a single title and a restore-from-backup entry (#2336) (17cff84e)
