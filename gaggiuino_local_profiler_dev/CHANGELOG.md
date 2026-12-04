@@ -1,3 +1,7 @@
+## dev-20261204_2312 — 2026-12-04
+
+- build: bump dev dependency cross-spawn 7.0.6 -> 7.1.2 (#2348) (c9867def)
+
 ## dev-20261204_2306 — 2026-12-04
 
 - New bean form silently drops out-of-range values (#2347) (fa5bb5c6)
