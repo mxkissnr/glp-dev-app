@@ -1,3 +1,7 @@
+## dev-20261204_0916 — 2026-12-04
+
+- Dial-In list is empty-looking for shots without bean, grind not shown (#2340) (8188214e)
+
 ## dev-20261204_0906 — 2026-12-04
 
 - Empty shot list on a fresh install points to a URL that was never configured (#2339) (d3e0e450)
