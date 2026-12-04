@@ -1,3 +1,7 @@
+## dev-20261204_0906 — 2026-12-04
+
+- Empty shot list on a fresh install points to a URL that was never configured (#2339) (d3e0e450)
+
 ## dev-20261204_0852 — 2026-12-04
 
 - Accessibility: no main landmark; decorative machine display not hidden (#2341) (9afbcac1)
