@@ -1,3 +1,7 @@
+## dev-20261204_1004 — 2026-12-04
+
+- Mobile topbar touch targets below 44 px (#2342) (29ddc7bb)
+
 ## dev-20261204_0916 — 2026-12-04
 
 - Dial-In list is empty-looking for shots without bean, grind not shown (#2340) (8188214e)
