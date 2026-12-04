@@ -1,3 +1,7 @@
+## dev-20261204_0852 — 2026-12-04
+
+- Accessibility: no main landmark; decorative machine display not hidden (#2341) (9afbcac1)
+
 ## dev-20261204_0726 — 2026-12-04
 
 - Onboarding: Save without host gives no feedback (#2337) (eefef812)
