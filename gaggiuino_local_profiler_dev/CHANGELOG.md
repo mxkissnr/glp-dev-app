@@ -1,3 +1,7 @@
+## dev-20261204_2253 — 2026-12-04
+
+- Shot counter reset on the machine stops the import of new shots (#2346) (843535b6)
+
 ## dev-20261204_2245 — 2026-12-04
 
 - Compute grind advice and the share-card verdict only in the backend (#2345) (eef5eef1)
