@@ -1,3 +1,7 @@
+## dev-20261204_1014 — 2026-12-04
+
+- Compute grind advice and the share-card verdict only in the backend (#2338) (28365d7a)
+
 ## dev-20261204_1004 — 2026-12-04
 
 - Mobile topbar touch targets below 44 px (#2342) (29ddc7bb)
