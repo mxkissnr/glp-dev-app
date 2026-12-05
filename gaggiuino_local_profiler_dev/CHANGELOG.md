@@ -1,3 +1,7 @@
+## dev-20261205_0030 — 2026-12-05
+
+- Annotation edits made while offline appear saved but are silently lost (#2349) (7d568b7c)
+
 ## dev-20261204_2312 — 2026-12-04
 
 - build: bump dev dependency cross-spawn 7.0.6 -> 7.1.2 (#2348) (c9867def)
