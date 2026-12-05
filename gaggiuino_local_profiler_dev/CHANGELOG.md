@@ -1,3 +1,7 @@
+## dev-20261205_1214 — 2026-12-05
+
+- Shot counter reset on the machine stops the import of new shots (#2350) (b9f8f100)
+
 ## dev-20261205_0030 — 2026-12-05
 
 - Annotation edits made while offline appear saved but are silently lost (#2349) (7d568b7c)
