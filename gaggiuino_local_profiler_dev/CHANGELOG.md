@@ -1,3 +1,7 @@
+## dev-20261205_1247 — 2026-12-05
+
+- fix(shots): labelled process values, add-bean prompt, no overlapping phase labels (#2352) (d7578d5d)
+
 ## dev-20261205_1214 — 2026-12-05
 
 - Shot counter reset on the machine stops the import of new shots (#2350) (b9f8f100)
