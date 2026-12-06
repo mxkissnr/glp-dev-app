@@ -1,3 +1,7 @@
+## dev-20261206_1758 — 2026-12-06
+
+- fix(backup): per-section restore result and MQTT kept unless chosen (#2287, #2288) (e42b21e8)
+
 ## dev-20261206_1518 — 2026-12-06
 
 - fix(library): distinct sort control and frozen-only bean stock (#2292, #2293) (428bb94c)
