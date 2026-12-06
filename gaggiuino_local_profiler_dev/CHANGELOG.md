@@ -1,3 +1,7 @@
+## dev-20261206_1418 — 2026-12-06
+
+- fix(shots): trash shows real days left and the machine shot number (#2268) (eaaab62c)
+
 ## dev-20261206_1300 — 2026-12-06
 
 - fix(shots): consistent score and verdict, aborted shots excluded from scoring (#2265) (4bd056d9)
