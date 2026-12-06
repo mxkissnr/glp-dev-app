@@ -1,3 +1,7 @@
+## dev-20261206_1518 — 2026-12-06
+
+- fix(library): distinct sort control and frozen-only bean stock (#2292, #2293) (428bb94c)
+
 ## dev-20261206_1430 — 2026-12-06
 
 - fix(machines): deleting a machine removes its data and keeps its backups (#2316) (34dc984c)
