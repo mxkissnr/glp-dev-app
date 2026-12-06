@@ -1,3 +1,7 @@
+## dev-20261206_1430 — 2026-12-06
+
+- fix(machines): deleting a machine removes its data and keeps its backups (#2316) (34dc984c)
+
 ## dev-20261206_1418 — 2026-12-06
 
 - fix(shots): trash shows real days left and the machine shot number (#2268) (eaaab62c)
