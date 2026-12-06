@@ -1,3 +1,7 @@
+## dev-20261206_1918 — 2026-12-06
+
+- fix: backup dialog Escape guard, orders-off nav and settings request (#2358, #2285, #2302) (a6e55e17)
+
 ## dev-20261206_1805 — 2026-12-06
 
 - fix(shots): date-unknown shots and shot date in the header (#2278, #2289) (f096c8a6)
