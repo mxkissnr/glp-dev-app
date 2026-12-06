@@ -1,3 +1,7 @@
+## dev-20261206_1955 — 2026-12-06
+
+- fix(live): quiet log for unreachable machines, no 0 target or cold-start hints in standby (#2296, #2297) (62a9258d)
+
 ## dev-20261206_1927 — 2026-12-06
 
 - fix(maintenance): firmware stamp per shot, consistent counts, log count scope (#2317, #2318, #2294) (6ecb4907)
