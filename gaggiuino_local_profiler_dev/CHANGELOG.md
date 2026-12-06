@@ -1,3 +1,7 @@
+## dev-20261206_1300 — 2026-12-06
+
+- fix(shots): consistent score and verdict, aborted shots excluded from scoring (#2265) (4bd056d9)
+
 ## dev-20261205_1247 — 2026-12-05
 
 - fix(shots): labelled process values, add-bean prompt, no overlapping phase labels (#2352) (d7578d5d)
