@@ -1,3 +1,7 @@
+## dev-20261206_1927 — 2026-12-06
+
+- fix(maintenance): firmware stamp per shot, consistent counts, log count scope (#2317, #2318, #2294) (6ecb4907)
+
 ## dev-20261206_1918 — 2026-12-06
 
 - fix: backup dialog Escape guard, orders-off nav and settings request (#2358, #2285, #2302) (a6e55e17)
