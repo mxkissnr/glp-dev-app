@@ -1,3 +1,7 @@
+## dev-20261207_1802 — 2026-12-07
+
+- fix(deps): update dependency barcode-detector to v3.2.5 (#2374) (4c1c4823)
+
 ## dev-20261207_1752 — 2026-12-07
 
 - Live tab returns to standby after a shot without offering the new shot (#2373) (34b477b1)
