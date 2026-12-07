@@ -1,3 +1,7 @@
+## dev-20261207_1632 — 2026-12-07
+
+- chore(deps): update zizmorcore/zizmor-action to v0.9.2 (f6f5acca)
+
 ## dev-20261207_0533 — 2026-12-07
 
 - chore(deps): update dev-dependencies (#2367) (266b9d49)
