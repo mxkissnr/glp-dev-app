@@ -1,3 +1,7 @@
+## dev-20261207_1849 — 2026-12-07
+
+- Bump the dev dependency minimatch to 11.0.10 (#2375) (001b511c)
+
 ## dev-20261207_1802 — 2026-12-07
 
 - fix(deps): update dependency barcode-detector to v3.2.5 (#2374) (4c1c4823)
