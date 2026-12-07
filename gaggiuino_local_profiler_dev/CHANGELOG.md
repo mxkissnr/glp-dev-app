@@ -1,3 +1,7 @@
+## dev-20261207_1714 — 2026-12-07
+
+- fix: local-time stats in standalone installs, MCP bean grouping by name (#2274, #2319) (b52404ec)
+
 ## dev-20261207_1632 — 2026-12-07
 
 - chore(deps): update zizmorcore/zizmor-action to v0.9.2 (f6f5acca)
