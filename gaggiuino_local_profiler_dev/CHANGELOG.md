@@ -1,3 +1,7 @@
+## dev-20261207_1901 — 2026-12-07
+
+- Sync can stall silently when the machine no longer serves any stored shot (#2376) (f1a08a89)
+
 ## dev-20261207_1849 — 2026-12-07
 
 - Bump the dev dependency minimatch to 11.0.10 (#2375) (001b511c)
