@@ -1,3 +1,7 @@
+## dev-20261207_0533 — 2026-12-07
+
+- chore(deps): update dev-dependencies (#2367) (266b9d49)
+
 ## dev-20261206_1955 — 2026-12-06
 
 - fix(live): quiet log for unreachable machines, no 0 target or cold-start hints in standby (#2296, #2297) (62a9258d)
