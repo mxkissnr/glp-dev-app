@@ -1,3 +1,7 @@
+## dev-20261207_2021 — 2026-12-07
+
+- Score hints: no-extraction can contradict the score, cached-only hints, brittle fixture test (#2377) (9dc63254)
+
 ## dev-20261207_1901 — 2026-12-07
 
 - Sync can stall silently when the machine no longer serves any stored shot (#2376) (f1a08a89)
