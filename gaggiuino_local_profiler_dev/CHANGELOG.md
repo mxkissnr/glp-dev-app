@@ -1,3 +1,7 @@
+## dev-20261207_1752 — 2026-12-07
+
+- Live tab returns to standby after a shot without offering the new shot (#2373) (34b477b1)
+
 ## dev-20261207_1714 — 2026-12-07
 
 - fix: local-time stats in standalone installs, MCP bean grouping by name (#2274, #2319) (b52404ec)
