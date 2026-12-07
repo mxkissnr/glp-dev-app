@@ -1,3 +1,7 @@
+## dev-20261207_2117 — 2026-12-07
+
+- fix: German day unit, achievement panel size and live chart reference (#2300, #2303, #2308) (#2378) (2c262c89)
+
 ## dev-20261207_2021 — 2026-12-07
 
 - Score hints: no-extraction can contradict the score, cached-only hints, brittle fixture test (#2377) (9dc63254)
