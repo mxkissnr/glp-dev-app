@@ -1,3 +1,7 @@
+## dev-20261208_2200 — 2026-12-08
+
+- Move best grind combos and the dial-in start grind to the backend and delete the frontend zero-point module (#2386) (ee2fc039)
+
 ## dev-20261208_1823 — 2026-12-08
 
 - Pick the previous comparable shot only in the backend (card delta and comparison line) (#2385) (a8524f65)
