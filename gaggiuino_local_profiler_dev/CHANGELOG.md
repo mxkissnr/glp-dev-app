@@ -1,3 +1,7 @@
+## dev-20261208_1823 — 2026-12-08
+
+- Pick the previous comparable shot only in the backend (card delta and comparison line) (#2385) (a8524f65)
+
 ## dev-20261208_1812 — 2026-12-08
 
 - Maintenance: one Go rule for shared (global) tasks instead of four copies (#2383) (45cf4720)
