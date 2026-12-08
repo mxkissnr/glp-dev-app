@@ -1,3 +1,7 @@
+## dev-20261208_1812 — 2026-12-08
+
+- Maintenance: one Go rule for shared (global) tasks instead of four copies (#2383) (45cf4720)
+
 ## dev-20261208_1727 — 2026-12-08
 
 - Notifications card cannot save while the orders feature is off (#2359) (#2381) (f06221d2)
