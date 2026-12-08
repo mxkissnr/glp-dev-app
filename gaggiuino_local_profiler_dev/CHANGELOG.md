@@ -1,3 +1,7 @@
+## dev-20261208_1658 — 2026-12-08
+
+- fix: compute shot metrics only in the backend, show yield without a dose (#2312, #2273) (#2380) (4f129d75)
+
 ## dev-20261207_2117 — 2026-12-07
 
 - fix: German day unit, achievement panel size and live chart reference (#2300, #2303, #2308) (#2378) (2c262c89)
