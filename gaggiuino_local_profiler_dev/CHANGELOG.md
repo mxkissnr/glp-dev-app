@@ -1,3 +1,7 @@
+## dev-20261208_1727 — 2026-12-08
+
+- Notifications card cannot save while the orders feature is off (#2359) (#2381) (f06221d2)
+
 ## dev-20261208_1658 — 2026-12-08
 
 - fix: compute shot metrics only in the backend, show yield without a dose (#2312, #2273) (#2380) (4f129d75)
