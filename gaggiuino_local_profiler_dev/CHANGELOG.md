@@ -1,3 +1,7 @@
+## dev-20261209_2000 — 2026-12-09
+
+- Compare view shows single-shot values instead of A/B side by side… (#2392) (c5146e73)
+
 ## dev-20261209_1809 — 2026-12-09
 
 - Fix the maintenance #1616 tests to use the machineId query key and cover the per-machine and all-machines views (#2391) (c5c51f23)
