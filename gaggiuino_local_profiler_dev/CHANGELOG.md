@@ -1,3 +1,7 @@
+## dev-20261209_1809 — 2026-12-09
+
+- Fix the maintenance #1616 tests to use the machineId query key and cover the per-machine and all-machines views (#2391) (c5c51f23)
+
 ## dev-20261209_1745 — 2026-12-09
 
 - Store a grinder id on shot annotations instead of matching by name (#2390) (1c5f6c6e)
