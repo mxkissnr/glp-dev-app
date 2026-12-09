@@ -1,3 +1,7 @@
+## dev-20261209_1745 — 2026-12-09
+
+- Store a grinder id on shot annotations instead of matching by name (#2390) (1c5f6c6e)
+
 ## dev-20261208_2200 — 2026-12-08
 
 - Move best grind combos and the dial-in start grind to the backend and delete the frontend zero-point module (#2386) (ee2fc039)
