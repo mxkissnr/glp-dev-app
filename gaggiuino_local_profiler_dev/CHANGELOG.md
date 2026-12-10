@@ -1,3 +1,7 @@
+## dev-20261210_0853 — 2026-12-10
+
+- Keep remembered grind settings and shot defaults linked to a grinder… (#2393) (17a5be72)
+
 ## dev-20261209_2000 — 2026-12-09
 
 - Compare view shows single-shot values instead of A/B side by side… (#2392) (c5146e73)
