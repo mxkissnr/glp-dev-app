@@ -1,3 +1,7 @@
+## dev-20261210_1307 — 2026-12-10
+
+- No URL/history navigation: back button leaves the app, no deep links (#2397) (04861b94)
+
 ## dev-20261210_0940 — 2026-12-10
 
 - Compute shot statistics only in the backend (one analytics service for app and MCP) (#2395) (0dfc1b46)
