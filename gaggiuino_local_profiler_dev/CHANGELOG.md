@@ -1,3 +1,7 @@
+## dev-20261210_1405 — 2026-12-10
+
+- App boots without a token after GET /api/token is rate-limited and only… (#2398) (9d3c30d9)
+
 ## dev-20261210_1307 — 2026-12-10
 
 - No URL/history navigation: back button leaves the app, no deep links (#2397) (04861b94)
