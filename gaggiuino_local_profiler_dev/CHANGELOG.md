@@ -1,3 +1,7 @@
+## dev-20261210_1648 — 2026-12-10
+
+- Remove the unused GET /api/analytics/compare route (#2401) (92c39d38)
+
 ## dev-20261210_1609 — 2026-12-10
 
 - Move the world map counts, the bean comparison and the Dial-In verdict to the Go analytics service (#2399) (d963cb8e)
