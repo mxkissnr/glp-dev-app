@@ -1,3 +1,7 @@
+## dev-20261210_0940 — 2026-12-10
+
+- Compute shot statistics only in the backend (one analytics service for app and MCP) (#2395) (0dfc1b46)
+
 ## dev-20261210_0928 — 2026-12-10
 
 - Dial-In start grind gives up when the newest shot on the grinder has no grind setting (#2394) (ed66ad9d)
