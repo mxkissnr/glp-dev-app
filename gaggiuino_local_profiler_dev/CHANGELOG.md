@@ -1,3 +1,7 @@
+## dev-20261210_1821 — 2026-12-10
+
+- Bean card and bean comparison compute the rating with different rules… (#2402) (37467f1c)
+
 ## dev-20261210_1648 — 2026-12-10
 
 - Remove the unused GET /api/analytics/compare route (#2401) (92c39d38)
