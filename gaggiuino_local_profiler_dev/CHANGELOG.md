@@ -1,3 +1,7 @@
+## dev-20261210_0928 — 2026-12-10
+
+- Dial-In start grind gives up when the newest shot on the grinder has no grind setting (#2394) (ed66ad9d)
+
 ## dev-20261210_0853 — 2026-12-10
 
 - Keep remembered grind settings and shot defaults linked to a grinder… (#2393) (17a5be72)
