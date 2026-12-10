@@ -1,3 +1,7 @@
+## dev-20261210_1609 — 2026-12-10
+
+- Move the world map counts, the bean comparison and the Dial-In verdict to the Go analytics service (#2399) (d963cb8e)
+
 ## dev-20261210_1405 — 2026-12-10
 
 - App boots without a token after GET /api/token is rate-limited and only… (#2398) (9d3c30d9)
