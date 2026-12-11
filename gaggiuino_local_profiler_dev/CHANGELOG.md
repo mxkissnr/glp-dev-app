@@ -1,3 +1,7 @@
+## dev-20261211_1949 — 2026-12-11
+
+- Statistics recipe card mixes shot sets for the ratio (#2441) (ad958b64)
+
 ## dev-20261211_1941 — 2026-12-11
 
 - Bean freshness settings: error text allows equal peak bounds, server… (#2440) (4d2224ed)
