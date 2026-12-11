@@ -1,3 +1,7 @@
+## dev-20261211_1431 — 2026-12-11
+
+- Shot page colours degassing and almost-ready freshness green (#2415) (#2438) (091ab394)
+
 ## dev-20261211_1424 — 2026-12-11
 
 - Start grind is empty for a new bean when a default grinder is set… (#2436) (0d4a1f53)
