@@ -1,3 +1,7 @@
+## dev-20261211_1941 — 2026-12-11
+
+- Bean freshness settings: error text allows equal peak bounds, server… (#2440) (4d2224ed)
+
 ## dev-20261211_1832 — 2026-12-11
 
 - Degassing tracker shows the bean's age at the shot (#2439) (349ee818)
