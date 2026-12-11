@@ -1,3 +1,8 @@
+## dev-20261211_1424 — 2026-12-11
+
+- Start grind is empty for a new bean when a default grinder is set… (#2436) (0d4a1f53)
+- Deep link to a shot of another machine silently opens a different shot (#2435) (f11b369a)
+
 ## dev-20261211_1343 — 2026-12-11
 
 - Guided dial-in wizard does not fetch the start grind after the bean is chosen (#2434) (bd2e44c3)
