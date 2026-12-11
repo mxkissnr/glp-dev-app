@@ -1,3 +1,7 @@
+## dev-20261211_0756 — 2026-12-11
+
+- security(deps): build with Go 1.27.5 and golang.org/x/net v0.64.0 (#2404) (f2dd5d26)
+
 ## dev-20261210_1821 — 2026-12-10
 
 - Bean card and bean comparison compute the rating with different rules… (#2402) (37467f1c)
