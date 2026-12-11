@@ -1,3 +1,7 @@
+## dev-20261211_2113 — 2026-12-11
+
+- Shot-saved event of a non-default GaggiMate triggers the default machine's sync (#2442) (5580fe14)
+
 ## dev-20261211_1949 — 2026-12-11
 
 - Statistics recipe card mixes shot sets for the ratio (#2441) (ad958b64)
