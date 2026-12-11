@@ -1,3 +1,7 @@
+## dev-20261211_2354 — 2026-12-11
+
+- "Up to date" achievement popup blocks a fresh install (#2444) (64f7adb8)
+
 ## dev-20261211_2122 — 2026-12-11
 
 - Restore dialog and achievement popup lack a dialog role (#2443) (33dcc842)
