@@ -1,3 +1,7 @@
+## dev-20261211_1058 — 2026-12-11
+
+- Move the bean facts of the comparison and the bean sheet to the Go service (#2406) (9501bd4c)
+
 ## dev-20261211_0756 — 2026-12-11
 
 - security(deps): build with Go 1.27.5 and golang.org/x/net v0.64.0 (#2404) (f2dd5d26)
