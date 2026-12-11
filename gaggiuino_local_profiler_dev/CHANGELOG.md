@@ -1,3 +1,7 @@
+## dev-20261211_1343 — 2026-12-11
+
+- Guided dial-in wizard does not fetch the start grind after the bean is chosen (#2434) (bd2e44c3)
+
 ## dev-20261211_1058 — 2026-12-11
 
 - Move the bean facts of the comparison and the bean sheet to the Go service (#2406) (9501bd4c)
