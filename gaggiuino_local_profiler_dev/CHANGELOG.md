@@ -1,3 +1,7 @@
+## dev-20261211_2122 — 2026-12-11
+
+- Restore dialog and achievement popup lack a dialog role (#2443) (33dcc842)
+
 ## dev-20261211_2113 — 2026-12-11
 
 - Shot-saved event of a non-default GaggiMate triggers the default machine's sync (#2442) (5580fe14)
