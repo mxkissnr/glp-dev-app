@@ -1,3 +1,7 @@
+## dev-20261211_1832 — 2026-12-11
+
+- Degassing tracker shows the bean's age at the shot (#2439) (349ee818)
+
 ## dev-20261211_1431 — 2026-12-11
 
 - Shot page colours degassing and almost-ready freshness green (#2415) (#2438) (091ab394)
