@@ -1,3 +1,16 @@
+## dev-20261212_1649 — 2026-12-12
+
+- Merge pull request #2491 from mxkissnr/main (84e5bb60)
+- Merge pull request #2489 from mxkissnr/release/v3.11.0 (0a239cf7)
+- docs: acceptance v3.11.0 case 40 result (492426ec)
+- docs: acceptance v3.11.0, CI results for cases 37 and 39 (1ddaff4c)
+- chore: refresh dev-stats (b2d81cc4)
+- chore: refresh v3.11.0 screenshots and dev-stats (d603da7a)
+- chore: drop oldest what's-new entry (cap of 8) (8e26011f)
+- chore: release v3.11.0 screenshots and dev-stats (6453a275)
+- docs: README and DOCS for v3.11.0 features (addresses, aborted shots) (87a21cae)
+- chore: release v3.11.0 (version, changelog, whats-new, acceptance protocol) (85c2c30c)
+
 ## dev-20261212_1447 — 2026-12-12
 
 - fix: "Last" clones only from the same machine's earlier shot (#2479) (#2488) (86b01979)
