@@ -1,3 +1,7 @@
+## dev-20261212_1327 — 2026-12-12
+
+- Beta retest fixes: shot load error, language re-render, accent contrast, duration rounding, annotate bean link (#2473) (939e0aba)
+
 ## dev-20261212_1210 — 2026-12-12
 
 - fix: shot page keeps offline-typed notes when the open shot refreshes (#2472) (ecc6159d)
