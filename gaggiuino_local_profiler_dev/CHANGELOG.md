@@ -1,3 +1,8 @@
+## dev-20261212_0224 — 2026-12-12
+
+- Fix Italian period phrasing in the statistics lines (#2447) (fe6309ec)
+- Topbar machine button contains the live readout text (#2446) (ce17ee8b)
+
 ## dev-20261212_0036 — 2026-12-12
 
 - Mobile: shot number truncated in the title, phase labels cut (#2445) (eb70c23f)
