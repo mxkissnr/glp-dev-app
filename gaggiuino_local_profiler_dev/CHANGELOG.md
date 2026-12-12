@@ -1,3 +1,7 @@
+## dev-20261212_1404 — 2026-12-12
+
+- German theme toggle: Dunkel instead of Dark (#2477) (#2478) (3e7497ed)
+
 ## dev-20261212_1327 — 2026-12-12
 
 - Beta retest fixes: shot load error, language re-render, accent contrast, duration rounding, annotate bean link (#2473) (939e0aba)
