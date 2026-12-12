@@ -1,3 +1,7 @@
+## dev-20261212_0313 — 2026-12-12
+
+- Frontend fixes from the beta re-test (forms, bean sheet, routing, banner, deltas) (#2461) (f77fcd02)
+
 ## dev-20261212_0301 — 2026-12-12
 
 - Go fixes from the beta re-test: bean age, phase-time verdict, Connected stamp (#2460) (9aff194f)
