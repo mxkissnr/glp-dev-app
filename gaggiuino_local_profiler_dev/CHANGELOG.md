@@ -1,3 +1,8 @@
+## dev-20261212_0301 — 2026-12-12
+
+- Go fixes from the beta re-test: bean age, phase-time verdict, Connected stamp (#2460) (9aff194f)
+- Shot page retry saves the offline rating, not the reset form (#2459) (e1e5586e)
+
 ## dev-20261212_0224 — 2026-12-12
 
 - Fix Italian period phrasing in the statistics lines (#2447) (fe6309ec)
