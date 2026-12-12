@@ -1,3 +1,7 @@
+## dev-20261212_1152 — 2026-12-12
+
+- Shot page: a star tap right after reconnect saves the old rating (#2470) (6c8ad7d3)
+
 ## dev-20261212_0316 — 2026-12-12
 
 - Move the machine readout out of the topbar status button (#2462) (e8afbf0e)
