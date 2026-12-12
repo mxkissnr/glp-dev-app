@@ -1,3 +1,7 @@
+## dev-20261212_0036 — 2026-12-12
+
+- Mobile: shot number truncated in the title, phase labels cut (#2445) (eb70c23f)
+
 ## dev-20261211_2354 — 2026-12-11
 
 - "Up to date" achievement popup blocks a fresh install (#2444) (64f7adb8)
