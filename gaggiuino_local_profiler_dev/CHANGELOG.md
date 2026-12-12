@@ -1,3 +1,7 @@
+## dev-20261212_1210 — 2026-12-12
+
+- fix: shot page keeps offline-typed notes when the open shot refreshes (#2472) (ecc6159d)
+
 ## dev-20261212_1152 — 2026-12-12
 
 - Shot page: a star tap right after reconnect saves the old rating (#2470) (6c8ad7d3)
