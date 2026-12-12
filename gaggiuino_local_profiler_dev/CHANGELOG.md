@@ -1,3 +1,7 @@
+## dev-20261212_2348 — 2026-12-12
+
+- Dial-in wizard never finds the shot when the machine clock is behind (#2492) (fdd01ce8)
+
 ## dev-20261212_1649 — 2026-12-12
 
 - Merge pull request #2491 from mxkissnr/main (84e5bb60)
