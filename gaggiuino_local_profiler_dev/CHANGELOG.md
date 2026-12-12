@@ -1,3 +1,7 @@
+## dev-20261212_1447 — 2026-12-12
+
+- fix: "Last" clones only from the same machine's earlier shot (#2479) (#2488) (86b01979)
+
 ## dev-20261212_1404 — 2026-12-12
 
 - German theme toggle: Dunkel instead of Dark (#2477) (#2478) (3e7497ed)
