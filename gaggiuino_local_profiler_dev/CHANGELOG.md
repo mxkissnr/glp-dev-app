@@ -1,3 +1,7 @@
+## dev-20261212_0316 — 2026-12-12
+
+- Move the machine readout out of the topbar status button (#2462) (e8afbf0e)
+
 ## dev-20261212_0313 — 2026-12-12
 
 - Frontend fixes from the beta re-test (forms, bean sheet, routing, banner, deltas) (#2461) (f77fcd02)
