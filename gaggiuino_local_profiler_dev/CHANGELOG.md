@@ -1,3 +1,7 @@
+## dev-20261213_0004 — 2026-12-13
+
+- Shot page shows no error state when only the shot detail request fails (#2493) (2e502e51)
+
 ## dev-20261212_2348 — 2026-12-12
 
 - Dial-in wizard never finds the shot when the machine clock is behind (#2492) (fdd01ce8)
