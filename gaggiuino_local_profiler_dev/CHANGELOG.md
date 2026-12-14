@@ -1,3 +1,7 @@
+## dev-20261214_1714 — 2026-12-14
+
+- feat(mcp): save an assistant's analysis to a shot (#2497) (#2498) (4681f6c4)
+
 ## dev-20261213_0004 — 2026-12-13
 
 - Shot page shows no error state when only the shot detail request fails (#2493) (2e502e51)
