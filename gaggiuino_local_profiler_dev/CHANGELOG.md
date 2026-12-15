@@ -1,3 +1,8 @@
+## dev-20261215_1538 — 2026-12-15
+
+- fix(deps): update dependency chart.js to v4.6.3 (#2500) (ba4c7197)
+- fix: count the soak after the fill as preinfusion (#2496) (af9827ad)
+
 ## dev-20261214_1714 — 2026-12-14
 
 - feat(mcp): save an assistant's analysis to a shot (#2497) (#2498) (4681f6c4)
