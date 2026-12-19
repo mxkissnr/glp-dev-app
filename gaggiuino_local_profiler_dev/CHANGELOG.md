@@ -1,3 +1,7 @@
+## dev-20261219_0911 — 2026-12-19
+
+- ci: rebuild the cached apk upgrade layer daily in the PR gate (#2508) (49105160)
+
 ## dev-20261215_1538 — 2026-12-15
 
 - fix(deps): update dependency chart.js to v4.6.3 (#2500) (ba4c7197)
