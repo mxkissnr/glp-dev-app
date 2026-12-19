@@ -1,3 +1,7 @@
+## dev-20261219_0943 — 2026-12-19
+
+- chore(deps): update github/codeql-action digest to 915412f (#2366) (9368037c)
+
 ## dev-20261219_0930 — 2026-12-19
 
 - feat: add Brazil to the home country list (#2504) (48cc98ae)
