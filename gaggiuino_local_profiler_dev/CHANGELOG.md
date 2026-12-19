@@ -1,3 +1,7 @@
+## dev-20261219_0930 — 2026-12-19
+
+- feat: add Brazil to the home country list (#2504) (48cc98ae)
+
 ## dev-20261219_0911 — 2026-12-19
 
 - ci: rebuild the cached apk upgrade layer daily in the PR gate (#2508) (49105160)
