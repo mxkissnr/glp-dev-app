@@ -1,3 +1,7 @@
+## dev-20261219_1027 — 2026-12-19
+
+- feat: add Brazilian Portuguese (pt-BR) as a UI language (#2506) (6a4bc76f)
+
 ## dev-20261219_0943 — 2026-12-19
 
 - chore(deps): update github/codeql-action digest to 915412f (#2366) (9368037c)
