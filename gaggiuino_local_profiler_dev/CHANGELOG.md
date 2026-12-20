@@ -1,3 +1,7 @@
+## dev-20261220_1607 — 2026-12-20
+
+- Bean age is computed in Go and TypeScript with different time zones… (#2523) (ead4c2b8)
+
 ## dev-20261220_1558 — 2026-12-20
 
 - Interpret the Gaggiuino readinessState after the warm-up (#2522) (2c4dc75c)
