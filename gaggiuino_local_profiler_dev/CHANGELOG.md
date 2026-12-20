@@ -1,3 +1,7 @@
+## dev-20261220_1459 — 2026-12-20
+
+- feat(machines): show a firmware stage at 0 % as preparing (#2510) (#2520) (ac4fc577)
+
 ## dev-20261220_1425 — 2026-12-20
 
 - Shot detail, library and maintenance API slower than in v3.10.0 (#2519) (3c324ffe)
