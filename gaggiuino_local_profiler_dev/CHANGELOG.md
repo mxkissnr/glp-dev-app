@@ -1,3 +1,7 @@
+## dev-20261220_1018 — 2026-12-20
+
+- Unset machine clock can stall the shot import (#2484) (#2516) (5e69e3ca)
+
 ## dev-20261220_1006 — 2026-12-20
 
 - Use the Gaggiuino machine's own warm-up state for readiness (#2515) (27c97f62)
