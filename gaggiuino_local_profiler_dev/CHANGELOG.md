@@ -1,3 +1,7 @@
+## dev-20261220_2025 — 2026-12-20
+
+- Profile draft from a bean is built only in TypeScript (#2494) (#2528) (073b1d2f)
+
 ## dev-20261220_2009 — 2026-12-20
 
 - Shot comparison has no address of its own (#2527) (6215f6f9)
