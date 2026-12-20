@@ -1,3 +1,7 @@
+## dev-20261220_1558 — 2026-12-20
+
+- Interpret the Gaggiuino readinessState after the warm-up (#2522) (2c4dc75c)
+
 ## dev-20261220_1459 — 2026-12-20
 
 - feat(machines): show a firmware stage at 0 % as preparing (#2510) (#2520) (ac4fc577)
