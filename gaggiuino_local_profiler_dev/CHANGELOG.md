@@ -1,3 +1,7 @@
+## dev-20261220_1006 — 2026-12-20
+
+- Use the Gaggiuino machine's own warm-up state for readiness (#2515) (27c97f62)
+
 ## dev-20261220_0952 — 2026-12-20
 
 - Calendar day sheet and recipe badge average only the loaded shots… (#2514) (3f96db47)
