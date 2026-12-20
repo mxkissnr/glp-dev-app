@@ -1,3 +1,7 @@
+## dev-20261220_1858 — 2026-12-20
+
+- Connection test: show why a machine is not reachable (#2525) (2fbb3d69)
+
 ## dev-20261220_1617 — 2026-12-20
 
 - fix: refresh all stored bean ages once after the update (#2524) (f3ea7bd1)
