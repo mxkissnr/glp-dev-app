@@ -1,3 +1,7 @@
+## dev-20261220_2108 — 2026-12-20
+
+- Energy use and cost per shot from the Gaggiuino energy monitor (#2529) (5c63430b)
+
 ## dev-20261220_2025 — 2026-12-20
 
 - Profile draft from a bean is built only in TypeScript (#2494) (#2528) (073b1d2f)
