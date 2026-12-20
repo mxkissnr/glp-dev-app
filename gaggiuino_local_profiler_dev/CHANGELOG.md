@@ -1,3 +1,7 @@
+## dev-20261220_0952 — 2026-12-20
+
+- Calendar day sheet and recipe badge average only the loaded shots… (#2514) (3f96db47)
+
 ## dev-20261219_1027 — 2026-12-19
 
 - feat: add Brazilian Portuguese (pt-BR) as a UI language (#2506) (6a4bc76f)
