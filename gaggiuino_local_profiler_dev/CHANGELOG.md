@@ -1,3 +1,7 @@
+## dev-20261220_2009 — 2026-12-20
+
+- Shot comparison has no address of its own (#2527) (6215f6f9)
+
 ## dev-20261220_1920 — 2026-12-20
 
 - Profile dial-in rules live only in TypeScript (#2482) (#2526) (0ab70812)
