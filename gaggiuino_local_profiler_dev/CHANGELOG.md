@@ -1,3 +1,7 @@
+## dev-20261220_1425 — 2026-12-20
+
+- Shot detail, library and maintenance API slower than in v3.10.0 (#2519) (3c324ffe)
+
 ## dev-20261220_1400 — 2026-12-20
 
 - MCP: let the write tools set a shot's bean and dose (#1991) (#2518) (517de291)
