@@ -1,3 +1,7 @@
+## dev-20261220_1920 — 2026-12-20
+
+- Profile dial-in rules live only in TypeScript (#2482) (#2526) (0ab70812)
+
 ## dev-20261220_1858 — 2026-12-20
 
 - Connection test: show why a machine is not reachable (#2525) (2fbb3d69)
