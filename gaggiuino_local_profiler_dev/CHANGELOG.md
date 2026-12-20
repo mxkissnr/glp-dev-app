@@ -1,3 +1,7 @@
+## dev-20261220_1040 — 2026-12-20
+
+- Shot detail, library and maintenance API slower than in v3.10.0 (#2480) (#2517) (9d22bea4)
+
 ## dev-20261220_1018 — 2026-12-20
 
 - Unset machine clock can stall the shot import (#2484) (#2516) (5e69e3ca)
