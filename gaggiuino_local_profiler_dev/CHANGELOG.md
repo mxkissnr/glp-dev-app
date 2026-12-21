@@ -1,3 +1,7 @@
+## dev-20261221_2309 — 2026-12-21
+
+- fix: small faults in import, statistics, charts, orders and error messages (#2561) (4fdface1)
+
 ## dev-20261221_2258 — 2026-12-21
 
 - fix: 13 logic faults in profiles, machine settings, notifications and restore (#2559) (e1a444e4)
