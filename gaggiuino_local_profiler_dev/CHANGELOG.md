@@ -1,3 +1,7 @@
+## dev-20261221_2258 — 2026-12-21
+
+- fix: 13 logic faults in profiles, machine settings, notifications and restore (#2559) (e1a444e4)
+
 ## dev-20261221_2216 — 2026-12-21
 
 - Fix profile export, switch state, ready-by, import currency and share card (#2557) (45f367b4)
