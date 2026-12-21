@@ -1,3 +1,7 @@
+## dev-20261221_0945 — 2026-12-21
+
+- fix(deps): update go-dependencies (#2531) (7d6f0e8d)
+
 ## dev-20261221_0931 — 2026-12-21
 
 - chore(deps): update actions/setup-node digest to 8fccf15 (#2499) (b8730010)
