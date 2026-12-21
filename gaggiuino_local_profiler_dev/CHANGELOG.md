@@ -1,3 +1,7 @@
+## dev-20261221_2216 — 2026-12-21
+
+- Fix profile export, switch state, ready-by, import currency and share card (#2557) (45f367b4)
+
 ## dev-20261221_2138 — 2026-12-21
 
 - Fix logic faults in beans, orders, maintenance and the shot list (#2554) (#2555) (3354cbb5)
