@@ -1,3 +1,7 @@
+## dev-20261221_2138 — 2026-12-21
+
+- Fix logic faults in beans, orders, maintenance and the shot list (#2554) (#2555) (3354cbb5)
+
 ## dev-20261221_2102 — 2026-12-21
 
 - fix: correct stock after undoing a drink, and a lighter page load (#2553) (a9e31b12)
