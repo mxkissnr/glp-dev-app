@@ -1,3 +1,7 @@
+## dev-20261221_2102 — 2026-12-21
+
+- fix: correct stock after undoing a drink, and a lighter page load (#2553) (a9e31b12)
+
 ## dev-20261221_2049 — 2026-12-21
 
 - fix: stricter handling of stored credentials and restored settings (#2551) (910f6aa4)
