@@ -1,3 +1,8 @@
+## dev-20261221_2049 — 2026-12-21
+
+- fix: stricter handling of stored credentials and restored settings (#2551) (910f6aa4)
+- docs: the integration's poll interval is no longer configurable (#2545) (6af3df41)
+
 ## dev-20261221_1409 — 2026-12-21
 
 - Merge pull request #2544 from mxkissnr/main (9fd60ea8)
