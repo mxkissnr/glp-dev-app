@@ -1,3 +1,7 @@
+## dev-20261221_0931 — 2026-12-21
+
+- chore(deps): update actions/setup-node digest to 8fccf15 (#2499) (b8730010)
+
 ## dev-20261220_2108 — 2026-12-20
 
 - Energy use and cost per shot from the Gaggiuino energy monitor (#2529) (5c63430b)
