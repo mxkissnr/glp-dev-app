@@ -1,3 +1,7 @@
+## dev-20261221_0957 — 2026-12-21
+
+- fix(deps): update dependency barcode-detector to v3.2.6 (#2530) (6859810e)
+
 ## dev-20261221_0945 — 2026-12-21
 
 - fix(deps): update go-dependencies (#2531) (7d6f0e8d)
