@@ -1,3 +1,14 @@
+## dev-20261221_1409 — 2026-12-21
+
+- Merge pull request #2544 from mxkissnr/main (9fd60ea8)
+- Merge pull request #2542 from mxkissnr/release/v3.12.0 (c802d54d)
+- docs: acceptance v3.12.0 case 38 result (3f621a7f)
+- chore: refresh dev-stats (44907b3e)
+- chore: refresh v3.12.0 screenshots without the banner gap (4050919f)
+- fix: hide the update banner before the screenshot run starts (#2541) (45ee9e5c)
+- chore: refresh v3.12.0 screenshots (6fc15c1e)
+- chore: release v3.12.0 (version, changelog, whats-new, acceptance protocol) (85b63bae)
+
 ## dev-20261221_1238 — 2026-12-21
 
 - Ready follows the machine's countdown, dial-in fixes (#2536, #2537, #2538) (#2540) (8dc12253)
