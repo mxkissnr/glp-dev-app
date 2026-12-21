@@ -1,3 +1,7 @@
+## dev-20261221_1238 — 2026-12-21
+
+- Ready follows the machine's countdown, dial-in fixes (#2536, #2537, #2538) (#2540) (8dc12253)
+
 ## dev-20261221_1127 — 2026-12-21
 
 - Holiday decoration: a small Christmas train (#2534) (#2535) (89f0425b)
