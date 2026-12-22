@@ -1,3 +1,7 @@
+## dev-20261222_1308 — 2026-12-22
+
+- fix: dial-in wizards on a GaggiMate, summary texts and session per bean (#2582) (6da28531)
+
 ## dev-20261222_1224 — 2026-12-22
 
 - fix: shot defaults follow the library, machineId stays in the app (#2578, #2579) (#2580) (c79fa5f6)
