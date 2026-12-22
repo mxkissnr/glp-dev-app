@@ -1,3 +1,7 @@
+## dev-20261222_0909 — 2026-12-22
+
+- feat: check request limits and the API layer in CI (#2568) (43eb258c)
+
 ## dev-20261222_0845 — 2026-12-22
 
 - fix: field check findings, open issues and profile editors (#2564) (da87aa09)
