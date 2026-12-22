@@ -1,3 +1,7 @@
+## dev-20261222_1131 — 2026-12-22
+
+- fix: read library beans through one typed structure (#2576) (adfc2f7e)
+
 ## dev-20261222_1115 — 2026-12-22
 
 - fix: read shot annotations through one typed structure (#2572) (a30ba379)
