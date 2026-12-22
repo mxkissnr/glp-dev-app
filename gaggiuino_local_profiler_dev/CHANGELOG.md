@@ -1,3 +1,7 @@
+## dev-20261222_0845 — 2026-12-22
+
+- fix: field check findings, open issues and profile editors (#2564) (da87aa09)
+
 ## dev-20261221_2309 — 2026-12-21
 
 - fix: small faults in import, statistics, charts, orders and error messages (#2561) (4fdface1)
