@@ -1,3 +1,7 @@
+## dev-20261222_1331 — 2026-12-22
+
+- feat: brew setup also applies the shot logging defaults (#2583) (#2584) (62d39ec8)
+
 ## dev-20261222_1308 — 2026-12-22
 
 - fix: dial-in wizards on a GaggiMate, summary texts and session per bean (#2582) (6da28531)
