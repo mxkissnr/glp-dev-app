@@ -1,3 +1,7 @@
+## dev-20261222_1115 — 2026-12-22
+
+- fix: read shot annotations through one typed structure (#2572) (a30ba379)
+
 ## dev-20261222_0929 — 2026-12-22
 
 - test: click tests for the forms in a real browser (#2570) (d16d090e)
