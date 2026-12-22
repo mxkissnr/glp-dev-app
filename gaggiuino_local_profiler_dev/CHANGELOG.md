@@ -1,3 +1,7 @@
+## dev-20261222_1145 — 2026-12-22
+
+- refactor: remove leftovers of the JavaScript and Node.js versions (#2577) (28814103)
+
 ## dev-20261222_1131 — 2026-12-22
 
 - fix: read library beans through one typed structure (#2576) (adfc2f7e)
