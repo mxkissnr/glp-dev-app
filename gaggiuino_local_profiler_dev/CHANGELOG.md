@@ -1,3 +1,7 @@
+## dev-20261222_1430 — 2026-12-22
+
+- fix: share card font, texts after a language switch, sync after a new shot numbering (#2585) (#2586) (e2fe0f9d)
+
 ## dev-20261222_1331 — 2026-12-22
 
 - feat: brew setup also applies the shot logging defaults (#2583) (#2584) (62d39ec8)
