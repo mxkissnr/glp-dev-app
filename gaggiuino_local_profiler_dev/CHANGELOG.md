@@ -1,3 +1,7 @@
+## dev-20261223_1220 — 2026-12-23
+
+- feat: push notification when a maintenance task is due (#2587) (#2588) (8f926d6f)
+
 ## dev-20261222_1430 — 2026-12-22
 
 - fix: share card font, texts after a language switch, sync after a new shot numbering (#2585) (#2586) (e2fe0f9d)
