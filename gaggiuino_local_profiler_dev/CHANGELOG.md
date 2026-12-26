@@ -1,3 +1,8 @@
+## dev-20261226_2108 — 2026-12-26
+
+- fix: name the profile to delete, show the open shot, translate the machine status (#2635) (cd3bf07b)
+- fix: show the next order first, keep the orders switch, follow links over sheets (#2634) (088796c5)
+
 ## dev-20261226_2043 — 2026-12-26
 
 - fix: keep notes from other devices, ask before discarding, refuse bad grinds (#2633) (6191a55b)
