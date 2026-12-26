@@ -1,3 +1,7 @@
+## dev-20261226_2043 — 2026-12-26
+
+- fix: keep notes from other devices, ask before discarding, refuse bad grinds (#2633) (6191a55b)
+
 ## dev-20261226_2000 — 2026-12-26
 
 - ci: start the image jobs without waiting for the Go job (#2613) (d3204e11)
