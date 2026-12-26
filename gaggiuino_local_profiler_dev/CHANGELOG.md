@@ -1,3 +1,7 @@
+## dev-20261226_1417 — 2026-12-26
+
+- Profile editor drops global stop conditions: time, pumped water and… (#2604) (514d8e9a)
+
 ## dev-20261226_1405 — 2026-12-26
 
 - feat: energy per day and week, and live power draw (#2511) (#2597) (74426cdd)
