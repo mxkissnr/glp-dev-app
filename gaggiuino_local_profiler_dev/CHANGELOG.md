@@ -1,3 +1,7 @@
+## dev-20261226_2349 — 2026-12-26
+
+- fix: keep analytics and library in place while they load (#2640) (1479fcc7)
+
 ## dev-20261226_2333 — 2026-12-26
 
 - feat: step between days in the coffee year's day sheet (#2639) (24506bb1)
