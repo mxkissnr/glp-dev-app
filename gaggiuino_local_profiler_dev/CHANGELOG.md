@@ -1,3 +1,7 @@
+## dev-20261226_1826 — 2026-12-26
+
+- feat: assign frozen portions to a chosen bag (#2607) (#2608) (a06bc648)
+
 ## dev-20261226_1448 — 2026-12-26
 
 - feat: open interface for machines that send their own shots (#2602) (#2606) (daccfcc1)
