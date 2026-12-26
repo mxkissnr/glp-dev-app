@@ -1,3 +1,7 @@
+## dev-20261226_1906 — 2026-12-26
+
+- feat: show the loose and the frozen part of a bean's stock (#2610) (#2611) (4e146983)
+
 ## dev-20261226_1844 — 2026-12-26
 
 - feat: back up and restore a GaggiMate's settings and profiles (#2600) (#2609) (e272f9df)
