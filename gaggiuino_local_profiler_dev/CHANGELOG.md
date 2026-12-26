@@ -1,3 +1,7 @@
+## dev-20261226_1405 — 2026-12-26
+
+- feat: energy per day and week, and live power draw (#2511) (#2597) (74426cdd)
+
 ## dev-20261226_1351 — 2026-12-26
 
 - feat: energy and cost per shot (#2511) (#2593) (ee6e5454)
