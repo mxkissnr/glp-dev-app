@@ -1,3 +1,7 @@
+## dev-20261226_1430 — 2026-12-26
+
+- feat: GaggiMate firmware version, updates and release channel (#2595, #2598) (#2596) (7ee33ba7)
+
 ## dev-20261226_1417 — 2026-12-26
 
 - Profile editor drops global stop conditions: time, pumped water and… (#2604) (514d8e9a)
