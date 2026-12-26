@@ -1,3 +1,8 @@
+## dev-20261226_1351 — 2026-12-26
+
+- feat: energy and cost per shot (#2511) (#2593) (ee6e5454)
+- fix: bean photo can be saved on short phone screens and is confirmed (#2591) (#2592) (eefd8a4a)
+
 ## dev-20261226_1241 — 2026-12-26
 
 - feat: notification switches directly on the settings page (#2589) (#2590) (daa621a8)
