@@ -1,3 +1,7 @@
+## dev-20261226_2000 — 2026-12-26
+
+- ci: start the image jobs without waiting for the Go job (#2613) (d3204e11)
+
 ## dev-20261226_1906 — 2026-12-26
 
 - feat: show the loose and the frozen part of a bean's stock (#2610) (#2611) (4e146983)
