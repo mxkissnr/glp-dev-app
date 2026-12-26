@@ -1,3 +1,7 @@
+## dev-20261226_1436 — 2026-12-26
+
+- feat: mode, tare and settings of a GaggiMate through the API (#2599) (#2605) (0cd2bb46)
+
 ## dev-20261226_1430 — 2026-12-26
 
 - feat: GaggiMate firmware version, updates and release channel (#2595, #2598) (#2596) (7ee33ba7)
