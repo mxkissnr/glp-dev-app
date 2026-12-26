@@ -1,3 +1,7 @@
+## dev-20261226_2250 — 2026-12-26
+
+- fix: raise form fields, the archive row and the stars to the target size (#2638) (0f74049e)
+
 ## dev-20261226_2229 — 2026-12-26
 
 - fix: one time rule for the guided dial-in and the shot page (#2637) (f7dcb5a8)
