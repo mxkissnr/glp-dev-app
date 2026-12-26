@@ -1,3 +1,7 @@
+## dev-20261226_1448 — 2026-12-26
+
+- feat: open interface for machines that send their own shots (#2602) (#2606) (daccfcc1)
+
 ## dev-20261226_1436 — 2026-12-26
 
 - feat: mode, tare and settings of a GaggiMate through the API (#2599) (#2605) (0cd2bb46)
