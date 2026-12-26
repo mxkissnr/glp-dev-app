@@ -1,3 +1,7 @@
+## dev-20261226_1844 — 2026-12-26
+
+- feat: back up and restore a GaggiMate's settings and profiles (#2600) (#2609) (e272f9df)
+
 ## dev-20261226_1826 — 2026-12-26
 
 - feat: assign frozen portions to a chosen bag (#2607) (#2608) (a06bc648)
