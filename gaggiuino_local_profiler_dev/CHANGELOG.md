@@ -1,3 +1,7 @@
+## dev-20261226_2229 — 2026-12-26
+
+- fix: one time rule for the guided dial-in and the shot page (#2637) (f7dcb5a8)
+
 ## dev-20261226_2214 — 2026-12-26
 
 - fix: world map rests, note fields name the allowed range (#2636) (26a5a4c9)
