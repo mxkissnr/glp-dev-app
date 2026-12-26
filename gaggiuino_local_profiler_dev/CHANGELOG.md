@@ -1,3 +1,7 @@
+## dev-20261226_2214 — 2026-12-26
+
+- fix: world map rests, note fields name the allowed range (#2636) (26a5a4c9)
+
 ## dev-20261226_2108 — 2026-12-26
 
 - fix: name the profile to delete, show the open shot, translate the machine status (#2635) (cd3bf07b)
