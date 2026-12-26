@@ -1,3 +1,7 @@
+## dev-20261226_1241 — 2026-12-26
+
+- feat: notification switches directly on the settings page (#2589) (#2590) (daa621a8)
+
 ## dev-20261223_1220 — 2026-12-23
 
 - feat: push notification when a maintenance task is due (#2587) (#2588) (8f926d6f)
