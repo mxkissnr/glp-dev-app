@@ -1,3 +1,7 @@
+## dev-20261227_0011 — 2026-12-27
+
+- fix: answer 404 for unknown shots, paths and profiles (#2642) (76d8dd50)
+
 ## dev-20261227_0000 — 2026-12-27
 
 - fix: load the open shot before the shot list (#2641) (2e25aaed)
