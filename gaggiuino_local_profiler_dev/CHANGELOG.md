@@ -1,3 +1,7 @@
+## dev-20261227_0035 — 2026-12-27
+
+- fix: clean up the remaining small beta test findings (#2643) (d2a2b221)
+
 ## dev-20261227_0011 — 2026-12-27
 
 - fix: answer 404 for unknown shots, paths and profiles (#2642) (76d8dd50)
