@@ -1,3 +1,7 @@
+## dev-20261227_0110 — 2026-12-27
+
+- docs: keep the wiki in the repository and check it against the app (#2647) (e4bc7c47)
+
 ## dev-20261227_0050 — 2026-12-27
 
 - fix: ask before the backups replace a changed machine form (#2645) (a22150ee)
