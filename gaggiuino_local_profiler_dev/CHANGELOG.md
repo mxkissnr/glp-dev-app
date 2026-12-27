@@ -1,3 +1,7 @@
+## dev-20261227_0000 — 2026-12-27
+
+- fix: load the open shot before the shot list (#2641) (2e25aaed)
+
 ## dev-20261226_2349 — 2026-12-26
 
 - fix: keep analytics and library in place while they load (#2640) (1479fcc7)
