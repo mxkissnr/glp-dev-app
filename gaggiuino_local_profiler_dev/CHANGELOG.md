@@ -1,3 +1,7 @@
+## dev-20261227_0050 — 2026-12-27
+
+- fix: ask before the backups replace a changed machine form (#2645) (a22150ee)
+
 ## dev-20261227_0035 — 2026-12-27
 
 - fix: clean up the remaining small beta test findings (#2643) (d2a2b221)
