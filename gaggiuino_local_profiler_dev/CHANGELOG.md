@@ -1,3 +1,7 @@
+## dev-20261229_1254 — 2026-12-29
+
+- Compress large API responses (#2657) (#2663) (9bd5f4cc)
+
 ## dev-20261229_1242 — 2026-12-29
 
 - GaggiMate shot chart colours preinfusion as extraction when that… (#2662) (154f8771)
