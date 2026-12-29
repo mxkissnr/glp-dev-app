@@ -1,3 +1,7 @@
+## dev-20261229_1748 — 2026-12-29
+
+- MQTT settings: say when GLP waits for the machine, and put labels above… (#2670) (eee151d1)
+
 ## dev-20261229_1654 — 2026-12-29
 
 - Small display and text fixes from the app check in December (#2658) (#2668) (cea822a5)
