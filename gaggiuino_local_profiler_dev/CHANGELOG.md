@@ -1,3 +1,8 @@
+## dev-20261229_1229 — 2026-12-29
+
+- ci: run the Go tests without the race detector on ppops branch pushes (#2659) (#2660) (471e9530)
+- fix: take dose, yield and ratio from the same shots (#2661) (3079818d)
+
 ## dev-20261229_1143 — 2026-12-29
 
 - fix: require an owner request for the raw database routes on dev builds (#2649) (3d6d1265)
