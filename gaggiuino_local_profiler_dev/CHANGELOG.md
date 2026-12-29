@@ -1,3 +1,8 @@
+## dev-20261229_1317 — 2026-12-29
+
+- fix: hide "Create profile" on a bean while a GaggiMate is selected (#2653) (#2665) (96393d5d)
+- Open interface: a shot sent again after a backup restore is stored… (#2664) (1949e66f)
+
 ## dev-20261229_1254 — 2026-12-29
 
 - Compress large API responses (#2657) (#2663) (9bd5f4cc)
