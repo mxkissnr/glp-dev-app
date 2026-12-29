@@ -1,3 +1,7 @@
+## dev-20261229_1542 — 2026-12-29
+
+- Shot list: searching and sorting freeze the page with a long history… (#2666) (acca53be)
+
 ## dev-20261229_1317 — 2026-12-29
 
 - fix: hide "Create profile" on a bean while a GaggiMate is selected (#2653) (#2665) (96393d5d)
