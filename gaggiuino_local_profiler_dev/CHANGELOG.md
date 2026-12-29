@@ -1,3 +1,7 @@
+## dev-20261229_1654 — 2026-12-29
+
+- Small display and text fixes from the app check in December (#2658) (#2668) (cea822a5)
+
 ## dev-20261229_1556 — 2026-12-29
 
 - Statistics and dial-in recompute every shot on each request (#2655) (#2667) (c6728564)
