@@ -1,3 +1,7 @@
+## dev-20261229_1143 — 2026-12-29
+
+- fix: require an owner request for the raw database routes on dev builds (#2649) (3d6d1265)
+
 ## dev-20261227_0110 — 2026-12-27
 
 - docs: keep the wiki in the repository and check it against the app (#2647) (e4bc7c47)
