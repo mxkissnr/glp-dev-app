@@ -1,3 +1,7 @@
+## dev-20261229_1242 — 2026-12-29
+
+- GaggiMate shot chart colours preinfusion as extraction when that… (#2662) (154f8771)
+
 ## dev-20261229_1229 — 2026-12-29
 
 - ci: run the Go tests without the race detector on ppops branch pushes (#2659) (#2660) (471e9530)
