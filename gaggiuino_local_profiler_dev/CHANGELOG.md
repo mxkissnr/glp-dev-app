@@ -1,3 +1,7 @@
+## dev-20261229_1556 — 2026-12-29
+
+- Statistics and dial-in recompute every shot on each request (#2655) (#2667) (c6728564)
+
 ## dev-20261229_1542 — 2026-12-29
 
 - Shot list: searching and sorting freeze the page with a long history… (#2666) (acca53be)
