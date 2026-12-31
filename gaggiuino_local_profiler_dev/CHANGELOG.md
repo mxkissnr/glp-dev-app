@@ -1,3 +1,8 @@
+## dev-20261231_1622 — 2026-12-31
+
+- fix: end background syncs before closing the database on stop (#2686) (0fadd7a3)
+- fix: use the app language's decimal sign for doses and weights (#2683) (e06ef77b)
+
 ## dev-20261231_1546 — 2026-12-31
 
 - test: set the options file once for the server test package (#2681) (dc92fae4)
