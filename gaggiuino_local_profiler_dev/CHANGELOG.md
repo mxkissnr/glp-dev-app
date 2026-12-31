@@ -1,3 +1,7 @@
+## dev-20261231_1512 — 2026-12-31
+
+- chore(deps): update vulnerable dev dependencies (#2676) (7a41d475)
+
 ## dev-20261231_1505 — 2026-12-31
 
 - fix: let a machine resend shots an older backup removed (#2677) (f83b63ea)
