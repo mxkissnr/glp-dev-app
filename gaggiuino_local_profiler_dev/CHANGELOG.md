@@ -1,3 +1,7 @@
+## dev-20261231_1546 — 2026-12-31
+
+- test: set the options file once for the server test package (#2681) (dc92fae4)
+
 ## dev-20261231_1512 — 2026-12-31
 
 - chore(deps): update vulnerable dev dependencies (#2676) (7a41d475)
