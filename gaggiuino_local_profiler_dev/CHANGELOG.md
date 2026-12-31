@@ -1,3 +1,7 @@
+## dev-20261231_1505 — 2026-12-31
+
+- fix: let a machine resend shots an older backup removed (#2677) (f83b63ea)
+
 ## dev-20261231_1453 — 2026-12-31
 
 - fix: guided dial-in on a second machine, decimal signs and empty results (#2678) (d756edee)
