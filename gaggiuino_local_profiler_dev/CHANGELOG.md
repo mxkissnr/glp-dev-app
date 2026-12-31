@@ -1,3 +1,7 @@
+## dev-20261231_1453 — 2026-12-31
+
+- fix: guided dial-in on a second machine, decimal signs and empty results (#2678) (d756edee)
+
 ## dev-20261229_1748 — 2026-12-29
 
 - MQTT settings: say when GLP waits for the machine, and put labels above… (#2670) (eee151d1)
