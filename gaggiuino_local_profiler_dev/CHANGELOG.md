@@ -1,3 +1,7 @@
+## dev-20270101_1221 — 2027-01-01
+
+- fix: share card average pressure, no maintenance push for disabled machines (#2694) (bcbe69f7)
+
 ## dev-20270101_1154 — 2027-01-01
 
 - fix: water temperature on the Live tab and other findings from the acceptance run (#2690) (fa6e3e0b)
