@@ -1,3 +1,7 @@
+## dev-20270101_1859 — 2027-01-01
+
+- fix: hide the machine's host name in read_app_data (#2710) (11998979)
+
 ## dev-20270101_1541 — 2027-01-01
 
 - feat: let an assistant read everything the app shows over MCP (#2708) (32ded8aa)
