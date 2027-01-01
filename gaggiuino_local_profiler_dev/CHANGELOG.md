@@ -1,3 +1,16 @@
+## dev-20270101_1321 — 2027-01-01
+
+- Merge pull request #2697 from mxkissnr/main (d292354e)
+- Merge pull request #2695 from mxkissnr/release/v3.13.0 (ce117532)
+- chore: refresh dev-stats (aef637e7)
+- docs: acceptance v3.13.0 case 75 result (2d8bc2a3)
+- test: wait for the change watcher before the next analytics test (aee8d3e3)
+- docs: mention the encrypted MQTT connection in the wiki (55593932)
+- chore: refresh dev-stats (044cf36d)
+- chore: refresh v3.13.0 screenshots (841f5083)
+- chore: keep the What's New list at eight releases (84250e8a)
+- chore: release v3.13.0 (version, changelog, whats-new, acceptance protocol) (a4b19f8e)
+
 ## dev-20270101_1221 — 2027-01-01
 
 - fix: share card average pressure, no maintenance push for disabled machines (#2694) (bcbe69f7)
