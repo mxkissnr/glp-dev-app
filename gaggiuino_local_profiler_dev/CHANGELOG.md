@@ -1,3 +1,7 @@
+## dev-20270101_1444 — 2027-01-01
+
+- feat: show the last known firmware version while a machine is offline (#2703) (f1f67bb2)
+
 ## dev-20270101_1439 — 2027-01-01
 
 - feat: hide the API token in the settings until the eye button is pressed (#2702) (a3c05839)
