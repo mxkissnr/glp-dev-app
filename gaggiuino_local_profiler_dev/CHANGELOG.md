@@ -1,3 +1,7 @@
+## dev-20270101_1541 — 2027-01-01
+
+- feat: let an assistant read everything the app shows over MCP (#2708) (32ded8aa)
+
 ## dev-20270101_1458 — 2027-01-01
 
 - fix: let the MCP server describe itself correctly to clients (#2706) (49126d14)
