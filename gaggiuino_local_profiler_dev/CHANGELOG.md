@@ -1,3 +1,8 @@
+## dev-20270101_1458 — 2027-01-01
+
+- fix: let the MCP server describe itself correctly to clients (#2706) (49126d14)
+- fix: keep missing readings in place when a shot is analysed (#2704) (93423acd)
+
 ## dev-20270101_1444 — 2027-01-01
 
 - feat: show the last known firmware version while a machine is offline (#2703) (f1f67bb2)
