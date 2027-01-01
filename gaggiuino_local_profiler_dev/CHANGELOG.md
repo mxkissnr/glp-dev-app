@@ -1,3 +1,8 @@
+## dev-20270101_1439 — 2027-01-01
+
+- feat: hide the API token in the settings until the eye button is pressed (#2702) (a3c05839)
+- feat: split a bean's stock into loose and frozen on the shelf (#2701) (851f2191)
+
 ## dev-20270101_1321 — 2027-01-01
 
 - Merge pull request #2697 from mxkissnr/main (d292354e)
