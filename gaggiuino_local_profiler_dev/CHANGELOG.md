@@ -1,3 +1,7 @@
+## dev-20270101_1052 — 2027-01-01
+
+- feat: rename the project to Golden Layer Project (#2688) (2857f72e)
+
 ## dev-20261231_1622 — 2026-12-31
 
 - fix: end background syncs before closing the database on stop (#2686) (0fadd7a3)
