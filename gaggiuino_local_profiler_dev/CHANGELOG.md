@@ -1,3 +1,7 @@
+## dev-20270101_1154 — 2027-01-01
+
+- fix: water temperature on the Live tab and other findings from the acceptance run (#2690) (fa6e3e0b)
+
 ## dev-20270101_1052 — 2027-01-01
 
 - feat: rename the project to Golden Layer Project (#2688) (2857f72e)
