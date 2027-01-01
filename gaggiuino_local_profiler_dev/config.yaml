@@ -1,4 +1,4 @@
-name: "GLP DEV — Gaggiuino Local Profiler (unstable)"
+name: "GLP DEV — Golden Layer Project (unstable)"
 # Rewritten automatically by .github/workflows/build-dev.yaml in the main
 # repository on every push to `dev`. Home Assistant offers an update when
 # this value changes, so it must be unique per build -- it is NOT the app's
