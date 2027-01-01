@@ -1,6 +1,7 @@
 # GLP Dev Channel — not for end users
 
-This repository exists so the GLP maintainer can test unreleased builds on a
+This repository belongs to GLP, the Golden Layer Project (formerly Gaggiuino
+Local Profiler). It exists so the GLP maintainer can test unreleased builds on a
 real Home Assistant instance **without touching the installation that normal
 users run**. It ships no source code: it is a Home Assistant app manifest
 that points at a container image built from the `dev` branch of
